@@ -1,4 +1,4 @@
-const url = window.location.origin + "/magrille.html";
+const url = window.location.origin + "/JSBingo/magrille.html";
 
 const qrcode = new QRCode(document.getElementById("qrcode"), {
   text: url,
