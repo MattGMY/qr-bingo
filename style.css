@@ -51,3 +51,8 @@ a {
     border-radius: 20px;
     padding: 8px 20px;
 }
+
+#qrcode {
+    margin-left: 4.2%;
+    margin-top: 4.2%;
+}
