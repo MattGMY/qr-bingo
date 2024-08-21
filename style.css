@@ -27,10 +27,13 @@ h1 {
 }
 
 .rectangle {
-    height: 330px;
-    width: 330px;
+    height: 310px;
+    width: 310px;
     background-color: #14003C;
     border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .bottom {
@@ -52,7 +55,12 @@ a {
     padding: 8px 20px;
 }
 
-#qrcode {
-    margin-left: 4.2%;
-    margin-top: 4.2%;
+.sous-rectangle {
+    height: 275px;
+    width: 275px;
+    background-color: #fff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
