@@ -1,4 +1,4 @@
-const url = "https://example.github.io/qr-bingo/magrille.html";
+const url = "https://jsbingo.netlify.app/magrille";
 
 const qrcode = new QRCode(document.getElementById("qrcode"), {
   text: url,
