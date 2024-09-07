@@ -19,3 +19,20 @@ h1 {
     font-style: normal;
     font-size: 100px;
 }
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+table {
+    overflow: hidden;
+    font-family: "Jua", sans-serif;
+}
+  
+th, td {
+    border: 5px solid #14003C;
+    border-radius: 15px;
+    padding: 8px 10px;
+}
