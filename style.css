@@ -3,6 +3,7 @@
 * {
     margin: 0;
     padding: 0;
+    overflow: hidden;
 }
 
 .head {
@@ -64,4 +65,40 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+.transi {
+    animation: trans 1s forwards;
+  }
+  
+  @keyframes trans {
+    from {
+      transform:translateY(0px);
+    }
+    to {
+      transform:translateY(1000px);
+    }
+  }
+
+#main-bingo{
+    height: 500px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.number, .number h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    border-radius: 50px;
+    font-size: 50px;
+    color: #fff;
+    background-color: #14003C;
 }
