@@ -5,7 +5,7 @@ function randomNumber(min, max){
 }
 
 cellule.forEach(cellule => {
-    cellule.textContent = randomNumber(1, 99);
+    cellule.textContent = randomNumber(1, 35);
 
     cellule.addEventListener("click", (event) => {
         if(cellule.classList.contains("clicked")){
