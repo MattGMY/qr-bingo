@@ -90,7 +90,7 @@ function showNumbers(){
     let newNumber;
     do {
       newNumber = randomNumber(1, 35)
-    } while (usedNumbers.includes(newNumber) && stop);
+    } while (usedNumbers.includes(newNumber));
 
     usedNumbers.push(newNumber)
 
