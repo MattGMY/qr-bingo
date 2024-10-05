@@ -92,7 +92,6 @@ a {
     display: none;
     align-items: center;
     justify-content: center;
-    background-color: red;
     flex-direction: row;
     flex-wrap: wrap;
 }

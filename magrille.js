@@ -1,7 +1,6 @@
 const cellules = document.querySelectorAll('td')
 const button = document.getElementById('bingo')
 
-// Configuration de Firebase
 const firebaseConfig = {
     apiKey: "YOUR_FIREBASE_API_KEY",
     authDomain: "YOUR_PROJECT.firebaseapp.com",
@@ -12,20 +11,15 @@ const firebaseConfig = {
     measurementId: "YOUR_MEASUREMENT_ID"
 };
 
-// Initialiser Firebase
 firebase.initializeApp(firebaseConfig);
-
-// Initialiser Firestore
 const db = firebase.firestore();
 
-// Écouteur pour le bouton de déclenchement du popup sur la page 2
 document.addEventListener('DOMContentLoaded', () => {
     button.addEventListener('click', () => {
-        // Déclenche l'affichage du popup dans Firestore
         db.collection('popupEvents').doc('popupState').set({
             showPopup: true
         }).then(() => {
-            console.log("Popup triggered from Page 2!");
+            console.log("Victoire envoyée");
         }).catch((error) => {
             console.error("Error triggering popup: ", error);
         });
@@ -56,7 +50,6 @@ function checkAllClicked(){
     });
 
     if (allClicked) {
-        console.log("Toutes les cellules sont cliquées !");
         button.style.display = "block"
     }
 }
