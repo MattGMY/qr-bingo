@@ -6,6 +6,12 @@
     overflow: hidden;
 }
 
+body {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
 .head {
     height: 250px;
     color: #14003C;
@@ -82,10 +88,11 @@ a {
 
 #main-bingo{
     height: 500px;
+    width: 66%;
     display: none;
     align-items: center;
     justify-content: center;
-    
+    background-color: red;
     flex-direction: row;
     flex-wrap: wrap;
 }

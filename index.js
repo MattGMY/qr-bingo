@@ -51,6 +51,6 @@ function showNumbers(){
     bingoMain.appendChild(newNum);
 
     counter++;
-  }, 5000);
+  }, 3000);
 }
 
