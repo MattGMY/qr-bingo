@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="magrille.css">
     <title>JSBingo - Grille</title>
+
+    <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-firestore-compat.js"></script>
 </head>
 <body>
     <div class="head">
@@ -30,6 +33,9 @@
               </tr>
             </tbody>
           </table>
+    </div>
+    <div class="bottom">
+      <button type="button" onclick="bingo()" id="bingo">BINGO!</button>
     </div>
     <script src="magrille.js"></script>
 </body>

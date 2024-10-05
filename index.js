@@ -11,6 +11,39 @@ const qrcode = new QRCode(document.getElementById("qrcode"), {
   correctLevel : QRCode.CorrectLevel.H
 });
 
+        // Configuration de Firebase
+        const firebaseConfig = {
+          apiKey: "YOUR_FIREBASE_API_KEY",
+          authDomain: "YOUR_PROJECT.firebaseapp.com",
+          projectId: "YOUR_PROJECT_ID",
+          storageBucket: "YOUR_PROJECT.appspot.com",
+          messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+          appId: "YOUR_APP_ID",
+          measurementId: "YOUR_MEASUREMENT_ID"
+      };
+
+      // Initialiser Firebase
+      firebase.initializeApp(firebaseConfig);
+
+      // Initialiser Firestore
+      const db = firebase.firestore();
+
+      // Écoute des changements dans Firestore
+      db.collection('popupEvents').doc('popupState').onSnapshot((doc) => {
+          if (doc.exists) {
+              const data = doc.data();
+              if (data.showPopup) {
+                  // Afficher le popup
+                  alert("Ceci est un popup déclenché depuis la page 2 !");
+                  
+                  // Réinitialiser le champ pour éviter que le popup ne se déclenche à nouveau
+                  db.collection('popupEvents').doc('popupState').update({
+                      showPopup: false
+                  });
+              }
+          }
+      });
+
 function start(){
   for (let i = 0; i < animElements.length; i++) {
     animElements[i].classList.add("transi");

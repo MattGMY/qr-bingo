@@ -6,15 +6,18 @@
     <link rel="stylesheet" href="style.css">
     <script src="https://cdn.jsdelivr.net/gh/davidshimjs/qrcodejs/qrcode.min.js"></script>
     <title>JSBingo</title>
+
+    <!-- Chargement des scripts Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-firestore-compat.js"></script>
 </head>
 <body>
     <div class="head">
         <h1>Bingo</h1>        
     </div>
-    <div id="main-bingo">
-    </div>
+    <div id="main-bingo"></div>
     <div class="main">
-        <img class="arrow" src="./img/arrow.png">
+        <img class="arrow" src="./img/arrow.png" alt="arrow">
         <div class="rectangle">
             <div class="sous-rectangle">
                 <div id="qrcode"></div>
@@ -23,7 +26,7 @@
     </div>
     <div class="bottom">
        <a onclick="start()" href="#">commencer</a>
-    </div>
+    </div>    
     <script src="index.js"></script>
 </body>
 </html>

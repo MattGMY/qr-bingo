@@ -43,3 +43,13 @@ th, td {
     color: white;
     background-color: #14003C;
 }
+
+.bottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#bingo{
+    display: none;
+}
