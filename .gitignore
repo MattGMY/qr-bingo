@@ -1,0 +1,10 @@
+# Local Firebase credentials
+firebase-config.js
+
+# Server auth files
+.htaccess
+.htpasswd
+
+# OS files
+.DS_Store
+Thumbs.db
